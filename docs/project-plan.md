@@ -61,4 +61,4 @@ this table.
 
 | What could go wrong | What we will do about it |
 |---|---|
-| \<e.g. our input file has empty cells or extra columns\> | \<e.g. shrink to one column and validate it\> |
+|missing or invalid attendance rates in 'data/attendance.csv' | validate input columns and skip or flag invalid rows with a clear error message |

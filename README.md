@@ -14,11 +14,13 @@ marked `TODO` or `<...>` is yours to replace.
 
 Every project in this course has the same three parts - **input → one processing step → output**:
 
+
 | Stage | In this template | In your project |
 |---|---|---|
-| Input | `data/sample_input.csv` + `config.yaml` | \<what your tool reads\> |
-| Process | `src/process.py` (two functions) | \<the one thing your tool decides or calculates\> |
-| Output | table in the terminal, optional Excel file | \<what your user gets back\> |
+| Input | `data/sample_input.csv` + `config.yaml` | `data/attendance.csv` + `config.yaml` |
+| Process | `src/process.py` (two functions) | Calculates attendance scores (`100 - rate`) and checks minimum score thresholds |
+| Output | table in the terminal, optional Excel file | Formatted attendance report table in the terminal (and optional Excel report) |
+
 
 ## 2. Run it
 
@@ -97,7 +99,7 @@ config.yaml            settings your tool reads at start-up
 data/                  sample input (replace with your own)
 src/main.py            the one command that runs the tool
 src/io_utils.py        input/output helpers - already written for you
-src/process.py         >>> your two blanks <<<
+src/process.py         calculates attendance scores and checks minimum thresholds
 tests/test_process.py  the bundled pytest example
 docs/project-plan.md   required: topic, scope, roles, schedule
 docs/manual-test-table.md  required: what you ran and what happened
