@@ -1,0 +1,6 @@
+name,cpu,status
+web-01,35,ok
+web-02,91,warn
+db-01,77,warn
+backup-01,12,ok
+mail-01,48,ok
