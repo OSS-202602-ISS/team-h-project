@@ -30,7 +30,18 @@ def format_label(name: str) -> str:
 
 
 def filter_records(records: list[dict], min_score: int) -> list[dict]:
-    """TODO (blank 1 of 2) - keep only the records worth reporting.
+    """def filter_records(records: list[dict], min_score: int) -> list[dict]:
+    result: list[dict] = []
+    for record in records:
+        if "score" not in record:
+            continue
+        try:
+            score_value = float(record["score"])
+        except (TypeError, ValueError):
+            continue
+        if score_value >= min_score:
+            result.append(record)
+    return result (blank 1 of 2) - keep only the records worth reporting.
 
     Args:
         records:   a list of dictionaries, one per input row, e.g.
@@ -46,7 +57,7 @@ def filter_records(records: list[dict], min_score: int) -> list[dict]:
         * `tests/test_process.py` already checks this function - run
           `python -m pytest` and make the failing test pass.
     """
-    return [r for r in records if r["score"] >= min_score]
+    return [r for r in records if r.get("score", 0) >= min_score]
 
 
 def summarize(records: list[dict]) -> dict:
@@ -72,4 +83,8 @@ def summarize(records: list[dict]) -> dict:
         return {"count": 0, "highest": None, "average": 0.0}
     highest = max(records, key=lambda r: r["score"])
     average = round(sum(r["score"] for r in records) / len(records), 1)
-    return {"count": len(records), "highest": highest, "average": average}
+    return {
+        "count": len(records),
+        "highest": highest,
+        "average": average,
+    }
