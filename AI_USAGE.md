@@ -8,8 +8,8 @@ Add one row per meaningful use. Keep it honest and short.
 
 |Date|Who|Tool|What you asked for|What you did with the answer|
 |-|-|-|-|-|
-|2026-12-03|@chaudharyarbin17-creator| Gemini |help fixing git email configuration and updating project documentation placeholders|updated git noreply email and filled in project-specific details in README,LICENSE,THIRD\_PARTY, and project-plan|
-|2026-12-10|@rajivtmg-source|Gemini|help setting up repository on a second laptop, fixing KeyError: 'score' in filter_records, and completing summarize|cloned repo on new laptop, updated filter_records and summarize in src/process.py, added unit tests, and verified with pytest and src.main|
+|2026-12-03|@chaudharyarbin17-creator| Gemini |help fixing git email configuration and updating project documentation placeholders|
+|2026-12-10|@rajivtmg-source|Gemini|help setting up repository on a second laptop, fixing KeyError: 'score' in filter_records, and opening PR #15|applied `r.get("score", 0)` in `src/process.py`, ran `pytest` and `python -m src.main`, and opened PR #15|
 
 ## The rule you are graded on
 
