@@ -57,7 +57,7 @@ def filter_records(records: list[dict], min_score: int) -> list[dict]:
         * `tests/test_process.py` already checks this function - run
           `python -m pytest` and make the failing test pass.
     """
-    return [r for r in records if r["score"] >= min_score]
+    return [r for r in records if r.get("score", 0) >= min_score]
 
 
 def summarize(records: list[dict]) -> dict:
