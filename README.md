@@ -1,9 +1,9 @@
-# \<PROJECT NAME - fill this in\>
+# Student Attendance Checker
 
-> One sentence: what does your tool do, and for whom?
-> Example: "Reads a server check list and reports which items need attention."
+> Reads a student attendance CSV file and prints a formatted table of students with low attendance for a course instructor.
 
-**Team \<letter\>** · \<GitHub usernames\> · Track: **A only** / **A + B** (keep one)
+**Team H** · @yonzanbibek @rajivtmg-source @vaxo56735-ai @chaudharyarbin17-creator · Track: **A only**
+
 
 This repository was made for your team from the course template. Everything
 marked `TODO` or `<...>` is yours to replace.
@@ -62,7 +62,19 @@ are not filled in yet. This is expected. See section 3.
 To use a secret (an API key, for example), copy `env.example` to a file named
 `.env`, put the real value there, and read it with `python-dotenv`. `.env` is
 git-ignored; never commit it. See the `python-dotenv` recipe card.
+Example: `python -m src.main` with `data/attendance.csv` prints
 
+```text
+ Students         
+┏━━━━━━━━━━┳━━━━━━━━━━━━━┓
+┃ Student  ┃    Missed % ┃
+┡━━━━━━━━━━╇━━━━━━━━━━━━━┩
+│ disk     │          92 │
+│ network  │          78 │
+│ cpu      │          88 │
+└──────────┴─────────────┘
+3 record(s) kept - average 86.0, highest Disk
+```
 ## 3. Your two blanks
 
 Open [`src/process.py`](src/process.py). Two functions raise `NotImplementedError`:
